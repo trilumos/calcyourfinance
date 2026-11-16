@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-09",
+  "date": "2026-11-16",
   "checked": 164,
   "counts": {
     "reached-no-assertion": 57,
-    "unconfirmed": 51,
-    "blocked": 36,
-    "http-error": 3,
-    "unchanged": 16,
+    "unconfirmed": 30,
+    "blocked": 59,
+    "http-error": 2,
+    "unchanged": 15,
     "unreachable": 1
   },
   "actionable": 0,
-  "reportFile": "rate-verification/2026-11-09.md"
+  "reportFile": "rate-verification/2026-11-16.md"
 }
